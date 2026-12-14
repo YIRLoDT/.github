@@ -52,7 +52,6 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 - **OLP:** Olympic Tin học Sinh viên Việt Nam
 - **Geneva:** trình bày nghiên cứu tại hội nghị quốc tế
 
-<!-- TODO(claude-code): thêm các công bố tiêu biểu, mới nhất lên đầu. -->
 <details>
 <summary><b>Công bố tiêu biểu</b></summary>
 
@@ -60,8 +59,10 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 
 | Năm | Tên bài báo | Nơi công bố |
 |---|---|---|
-| {{YEAR}} | {{PAPER_TITLE}} | {{VENUE}} |
-| {{YEAR}} | {{PAPER_TITLE}} | {{VENUE}} |
+| 2026 | [SignReGraph: rethinking skeleton-based sign language recognition with masked self-supervision](https://link.springer.com/article/10.1007/s00530-026-02686-z) | *Multimedia Systems* (Q1) |
+| 2025 | [Enhancing Video-Only Sign Language Recognition with Wasserstein Knowledge Distillation on the VSL Dataset](https://ieeexplore.ieee.org/abstract/document/11133732) | MAPR 2025, International Conference on Multimedia Analysis and Pattern Recognition |
+| 2025 | [Cross-attention multi branch for Vietnamese sign language recognition: CrossViViT](https://link.springer.com/article/10.1007/s10791-025-09669-0) | *Discover Computing* (Q2) |
+| 2025 | [Diffusion Model-Enhanced Environment Reconstruction in ISAC](https://arxiv.org/abs/2511.19044) | *IEEE Wireless Communications Letters* (Q1) |
 
 </details>
 
@@ -78,7 +79,7 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 ## `//` Gia nhập Lab
 
 <p align="center">
-  <a href="{{APPLY_FORM_URL}}"><img src="assets/join.png" width="100%" alt="Join the lab. Tuyển thành viên mỗi khoá. Nộp hồ sơ ngay."></a>
+  <a href="https://www.facebook.com/YIRLODT"><img src="assets/join.png" width="100%" alt="Join the lab. Tuyển thành viên mỗi khoá. Nộp hồ sơ ngay."></a>
 </p>
 
 Lab tuyển thành viên **mỗi khoá**. Nếu bạn là sinh viên PTIT, tò mò về thị giác máy tính, AI hay IoT và muốn có trải nghiệm nghiên cứu thật, Lab rất muốn gặp bạn.
@@ -91,9 +92,19 @@ Lab tuyển thành viên **mỗi khoá**. Nếu bạn là sinh viên PTIT, tò m
 
 **Cách ứng tuyển**
 
-1. Theo dõi fanpage để cập nhật đợt tuyển tiếp theo → [{{FACEBOOK_NAME}}]({{FACEBOOK_URL}})
-2. Điền đơn đăng ký → **[Nộp hồ sơ ngay]({{APPLY_FORM_URL}})**
-3. Phỏng vấn ngắn với nhóm, sau đó bắt đầu hội nhập
+Lab mở đơn tuyển **mỗi khoá**. Mỗi đợt, đơn đăng ký và lịch trình sẽ được thông báo trên fanpage → **[facebook.com/YIRLODT](https://www.facebook.com/YIRLODT)**
+
+Quá trình tuyển chọn gồm ba vòng:
+
+| Vòng | Giai đoạn | Nội dung |
+|:-:|---|---|
+| `01` | **Đơn đăng ký** | Điền đơn được đăng trên fanpage: giới thiệu bản thân, kỹ năng và lý do bạn muốn tham gia Lab. |
+| `02` | **Phỏng vấn** | Ứng viên vượt qua vòng đơn sẽ gặp nhóm để trao đổi về nền tảng, động lực và cách bạn tư duy giải quyết vấn đề. |
+| `03` | **Dự án cuối** | Bạn giải quyết một bài toán thực tế từ các nghiên cứu của Lab trong thời gian cho trước, sau đó trình bày hướng tiếp cận và kết quả. |
+
+Ứng viên vượt qua cả ba vòng sẽ chính thức trở thành thành viên và bắt đầu hội nhập cùng người hướng dẫn.
+
+Có thắc mắc? Gửi email tới [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) hoặc nhắn tin cho fanpage.
 
 <br>
 
@@ -111,11 +122,11 @@ Lab tuyển thành viên **mỗi khoá**. Nếu bạn là sinh viên PTIT, tò m
 
 | | |
 |---|---|
-| **Trưởng Lab** | {{LAB_LEAD_NAME}} |
-| **Email** | [{{LAB_EMAIL}}](mailto:{{LAB_EMAIL}}) |
-| **Fanpage** | [{{FACEBOOK_NAME}}]({{FACEBOOK_URL}}) |
-| **Website** | [{{WEBSITE_URL}}]({{WEBSITE_URL}}) |
-| **Địa chỉ** | {{ROOM}}, Học viện Công nghệ Bưu chính Viễn thông, Hà Nội, Việt Nam |
+| **Trưởng Lab** | Prof. Vũ Hoài Nam |
+| **Email** | [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) |
+| **Fanpage** | [facebook.com/YIRLODT](https://www.facebook.com/YIRLODT) |
+| **Website** | [yirlodt.org](https://yirlodt.org/) |
+| **Địa chỉ** | Toà nhà Trung tâm Khởi nghiệp và Đổi mới sáng tạo PTIT, Học viện Công nghệ Bưu chính Viễn thông, Hà Nội, Việt Nam |
 
 <br>
 

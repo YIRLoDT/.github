@@ -52,7 +52,6 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 - **OLP:** Vietnam Student IT Olympiad
 - **Geneva:** presenting our work at an international conference
 
-<!-- TODO(claude-code): add selected publications below, newest first. -->
 <details>
 <summary><b>Selected publications</b></summary>
 
@@ -60,8 +59,10 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 
 | Year | Title | Venue |
 |---|---|---|
-| {{YEAR}} | {{PAPER_TITLE}} | {{VENUE}} |
-| {{YEAR}} | {{PAPER_TITLE}} | {{VENUE}} |
+| 2026 | [SignReGraph: rethinking skeleton-based sign language recognition with masked self-supervision](https://link.springer.com/article/10.1007/s00530-026-02686-z) | *Multimedia Systems* (Q1) |
+| 2025 | [Enhancing Video-Only Sign Language Recognition with Wasserstein Knowledge Distillation on the VSL Dataset](https://ieeexplore.ieee.org/abstract/document/11133732) | MAPR 2025, International Conference on Multimedia Analysis and Pattern Recognition |
+| 2025 | [Cross-attention multi branch for Vietnamese sign language recognition: CrossViViT](https://link.springer.com/article/10.1007/s10791-025-09669-0) | *Discover Computing* (Q2) |
+| 2025 | [Diffusion Model-Enhanced Environment Reconstruction in ISAC](https://arxiv.org/abs/2511.19044) | *IEEE Wireless Communications Letters* (Q1) |
 
 </details>
 
@@ -78,7 +79,7 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 ## `//` Join the lab
 
 <p align="center">
-  <a href="{{APPLY_FORM_URL}}"><img src="assets/join.png" width="100%" alt="Join the lab. We recruit members every cohort. Nộp hồ sơ ngay — apply now."></a>
+  <a href="https://www.facebook.com/YIRLODT"><img src="assets/join.png" width="100%" alt="Join the lab. We recruit members every cohort. Nộp hồ sơ ngay — apply now."></a>
 </p>
 
 We recruit new members **every cohort**. If you are a PTIT student who is curious about computer vision, AI or IoT, and you want real research experience, we'd like to hear from you.
@@ -91,9 +92,19 @@ We recruit new members **every cohort**. If you are a PTIT student who is curiou
 
 **How to apply**
 
-1. Follow our fanpage for the next recruitment round → [{{FACEBOOK_NAME}}]({{FACEBOOK_URL}})
-2. Fill in the application form → **[Apply now]({{APPLY_FORM_URL}})**
-3. Short interview with the team, then onboarding
+We open applications **every cohort**. Each round, the application form and timeline are announced on our fanpage → **[facebook.com/YIRLODT](https://www.facebook.com/YIRLODT)**
+
+Selection runs in three rounds:
+
+| Round | Stage | What happens |
+|:-:|---|---|
+| `01` | **Application form** | Fill in the form posted on our fanpage: tell us about yourself, your skills and why you want to join. |
+| `02` | **Interview** | Shortlisted candidates meet the team to talk about their background, motivation and how they think through problems. |
+| `03` | **Final project** | You tackle a real problem from our research over a set period, then present your approach and results to the lab. |
+
+Candidates who pass all three rounds join the lab and start onboarding with a mentor.
+
+Questions? Email us at [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) or message the fanpage.
 
 <br>
 
@@ -111,11 +122,11 @@ We recruit new members **every cohort**. If you are a PTIT student who is curiou
 
 | | |
 |---|---|
-| **Lab lead** | {{LAB_LEAD_NAME}} |
-| **Email** | [{{LAB_EMAIL}}](mailto:{{LAB_EMAIL}}) |
-| **Fanpage** | [{{FACEBOOK_NAME}}]({{FACEBOOK_URL}}) |
-| **Website** | [{{WEBSITE_URL}}]({{WEBSITE_URL}}) |
-| **Address** | {{ROOM}}, Posts and Telecommunications Institute of Technology, Hà Nội, Việt Nam |
+| **Lab lead** | Prof. Vu Hoai Nam |
+| **Email** | [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) |
+| **Fanpage** | [facebook.com/YIRLODT](https://www.facebook.com/YIRLODT) |
+| **Website** | [yirlodt.org](https://yirlodt.org/) |
+| **Address** | PTIT Innovation and Entrepreneurship Center (Toà nhà Trung tâm Khởi nghiệp và Đổi mới sáng tạo PTIT), Posts and Telecommunications Institute of Technology, Hà Nội, Việt Nam |
 
 <br>
 
