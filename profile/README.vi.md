@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="YIRLoDT — Lab Nghiên cứu Sáng tạo trẻ về Công nghệ số. PTIT, Khoa Trí tuệ nhân tạo, Hà Nội. Research. People. Impact.">
+  <img src="../assets/hero.png" width="100%" alt="YIRLoDT — Lab Nghiên cứu Sáng tạo trẻ về Công nghệ số. PTIT, Khoa Trí tuệ nhân tạo, Hà Nội. Research. People. Impact.">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 ## `//` Hướng nghiên cứu
 
 <p align="center">
-  <img src="assets/research.png" width="100%" alt="Hướng nghiên cứu: Thị giác máy tính (trọng tâm), Trí tuệ nhân tạo, Sinh ngôn ngữ ký hiệu, Internet vạn vật.">
+  <img src="../assets/research.png" width="100%" alt="Hướng nghiên cứu: Thị giác máy tính (trọng tâm), Trí tuệ nhân tạo, Sinh ngôn ngữ ký hiệu, Internet vạn vật.">
 </p>
 
 | | Hướng | Nội dung |
@@ -43,7 +43,7 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 ## `//` Thành tích nổi bật
 
 <p align="center">
-  <img src="assets/highlights.png" width="100%" alt="Thành tích: đề tài NAFOSTED 27/2025/TN; Coding Fest tại Đại học Sydney; các đội đoạt giải P-Innovation; Olympic Tin học sinh viên (OLP); hội nghị quốc tế tại Geneva.">
+  <img src="../assets/highlights.png" width="100%" alt="Thành tích: đề tài NAFOSTED 27/2025/TN; Coding Fest tại Đại học Sydney; các đội đoạt giải P-Innovation; Olympic Tin học sinh viên (OLP); hội nghị quốc tế tại Geneva.">
 </p>
 
 - **Đề tài nghiên cứu cấp quốc gia:** NAFOSTED `27/2025/TN`
@@ -71,7 +71,7 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 ## `//` Đời sống ở Lab
 
 <p align="center">
-  <img src="assets/gallery.webp" width="100%" alt="Ảnh: đội tại Coding Fest, Đại học Sydney; thành viên làm việc tại Lab, PTIT Hà Nội; phiên hội nghị tại Geneva.">
+  <img src="../assets/gallery.webp" width="100%" alt="Ảnh: đội tại Coding Fest, Đại học Sydney; thành viên làm việc tại Lab, PTIT Hà Nội; phiên hội nghị tại Geneva.">
 </p>
 
 <br>
@@ -79,7 +79,7 @@ Hướng nghiên cứu trọng tâm của Lab là **thị giác máy tính**, b�
 ## `//` Gia nhập Lab
 
 <p align="center">
-  <a href="https://www.facebook.com/YIRLODT"><img src="assets/join.png" width="100%" alt="Join the lab. Tuyển thành viên mỗi khoá. Nộp hồ sơ ngay."></a>
+  <a href="https://www.facebook.com/YIRLODT"><img src="../assets/join.png" width="100%" alt="Join the lab. Tuyển thành viên mỗi khoá. Nộp hồ sơ ngay."></a>
 </p>
 
 Lab tuyển thành viên **mỗi khoá**. Nếu bạn là sinh viên PTIT, tò mò về thị giác máy tính, AI hay IoT và muốn có trải nghiệm nghiên cứu thật, Lab rất muốn gặp bạn.
@@ -108,15 +108,18 @@ Có thắc mắc? Gửi email tới [yirlodtptit@gmail.com](mailto:yirlodtptit@g
 
 <br>
 
+<!-- Hidden until real repositories are listed.
+
 ## `//` Dự án & kho mã
 
-<!-- TODO(claude-code): liệt kê các repository công khai của tổ chức. -->
+TODO(claude-code): liệt kê các repository công khai của tổ chức.
 | Repository | Hướng | Mô tả |
 |---|---|---|
 | [`{{REPO_NAME}}`](https://github.com/{{GITHUB_ORG}}/{{REPO_NAME}}) | `R–0X` | {{ONE_LINE_DESCRIPTION}} |
 | [`{{REPO_NAME}}`](https://github.com/{{GITHUB_ORG}}/{{REPO_NAME}}) | `R–0X` | {{ONE_LINE_DESCRIPTION}} |
 
 <br>
+-->
 
 ## `//` Liên hệ
 
@@ -131,5 +134,5 @@ Có thắc mắc? Gửi email tới [yirlodtptit@gmail.com](mailto:yirlodtptit@g
 <br>
 
 <p align="center">
-  <img src="assets/footer.png" width="100%" alt="YIRLoDT — Ý tưởng hôm nay, kiến tạo ngày mai. Research · People · Impact.">
+  <img src="../assets/footer.png" width="100%" alt="YIRLoDT — Ý tưởng hôm nay, kiến tạo ngày mai. Research · People · Impact.">
 </p>

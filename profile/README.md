@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="YIRLoDT — Young Innovation Research Laboratory on Digital Technology. PTIT, Faculty of Artificial Intelligence, Hà Nội. Research. People. Impact.">
+  <img src="../assets/hero.png" width="100%" alt="YIRLoDT — Young Innovation Research Laboratory on Digital Technology. PTIT, Faculty of Artificial Intelligence, Hà Nội. Research. People. Impact.">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 ## `//` Research areas
 
 <p align="center">
-  <img src="assets/research.png" width="100%" alt="Research areas: Computer vision (main focus), Artificial intelligence, Sign-language generation, Internet of Things.">
+  <img src="../assets/research.png" width="100%" alt="Research areas: Computer vision (main focus), Artificial intelligence, Sign-language generation, Internet of Things.">
 </p>
 
 | | Area | What we work on |
@@ -43,7 +43,7 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 ## `//` Highlights
 
 <p align="center">
-  <img src="assets/highlights.png" width="100%" alt="Highlights: NAFOSTED national research grant 27/2025/TN; Coding Fest at the University of Sydney; P-Innovation award-winning teams; OLP Vietnam student IT olympiad; international conference in Geneva.">
+  <img src="../assets/highlights.png" width="100%" alt="Highlights: NAFOSTED national research grant 27/2025/TN; Coding Fest at the University of Sydney; P-Innovation award-winning teams; OLP Vietnam student IT olympiad; international conference in Geneva.">
 </p>
 
 - **National research grant:** NAFOSTED project `27/2025/TN`
@@ -71,7 +71,7 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 ## `//` Life at the lab
 
 <p align="center">
-  <img src="assets/gallery.webp" width="100%" alt="Photos: the team at Coding Fest, University of Sydney; members working in the lab at PTIT Hà Nội; a conference session in Geneva.">
+  <img src="../assets/gallery.webp" width="100%" alt="Photos: the team at Coding Fest, University of Sydney; members working in the lab at PTIT Hà Nội; a conference session in Geneva.">
 </p>
 
 <br>
@@ -79,7 +79,7 @@ Our main focus is **computer vision**, alongside applied AI, sign-language gener
 ## `//` Join the lab
 
 <p align="center">
-  <a href="https://www.facebook.com/YIRLODT"><img src="assets/join.png" width="100%" alt="Join the lab. We recruit members every cohort. Nộp hồ sơ ngay — apply now."></a>
+  <a href="https://www.facebook.com/YIRLODT"><img src="../assets/join.png" width="100%" alt="Join the lab. We recruit members every cohort. Nộp hồ sơ ngay — apply now."></a>
 </p>
 
 We recruit new members **every cohort**. If you are a PTIT student who is curious about computer vision, AI or IoT, and you want real research experience, we'd like to hear from you.
@@ -108,15 +108,18 @@ Questions? Email us at [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) or 
 
 <br>
 
+<!-- Hidden until real repositories are listed.
+
 ## `//` Projects & repositories
 
-<!-- TODO(claude-code): list the organisation's public repositories. -->
+TODO(claude-code): list the organisation's public repositories.
 | Repository | Area | Description |
 |---|---|---|
 | [`{{REPO_NAME}}`](https://github.com/{{GITHUB_ORG}}/{{REPO_NAME}}) | `R–0X` | {{ONE_LINE_DESCRIPTION}} |
 | [`{{REPO_NAME}}`](https://github.com/{{GITHUB_ORG}}/{{REPO_NAME}}) | `R–0X` | {{ONE_LINE_DESCRIPTION}} |
 
 <br>
+-->
 
 ## `//` Contact
 
@@ -131,5 +134,5 @@ Questions? Email us at [yirlodtptit@gmail.com](mailto:yirlodtptit@gmail.com) or 
 <br>
 
 <p align="center">
-  <img src="assets/footer.png" width="100%" alt="YIRLoDT — Ý tưởng hôm nay, kiến tạo ngày mai. Research · People · Impact.">
+  <img src="../assets/footer.png" width="100%" alt="YIRLoDT — Ý tưởng hôm nay, kiến tạo ngày mai. Research · People · Impact.">
 </p>
