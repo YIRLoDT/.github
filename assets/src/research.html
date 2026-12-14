@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css">
+<style>
+.g{width:1280px;height:600px;grid-template-columns:1fr 1fr 1fr 1fr;grid-template-rows:1fr 1fr}
+.hero{grid-column:1/3;grid-row:1/3;padding:48px}
+.wide{grid-column:3/5}
+.cell{padding:30px 32px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
+.cell .icon{width:40px;height:40px}
+.hero .icon{width:64px;height:64px;color:var(--orange-500)}
+.hero .display{font-size:92px;margin-top:auto;position:relative}
+.hero .body{margin-top:20px;max-width:480px;position:relative}
+.hero .row{margin-top:28px;position:relative}
+.cell .h3{margin-top:auto;position:relative}
+.cell .small{margin-top:8px;position:relative}
+.ink .pill.outline{color:var(--ink-400)}
+.wide .small{max-width:420px}
+.wide .node{position:absolute;right:-16px;bottom:40px;width:210px;color:var(--ink-950)}
+</style></head><body>
+<div class="g" id="g">
+  <section class="panel ink hero">
+    <div class="gridbg"></div>
+    <span class="coord" style="right:24px;bottom:22px">R–01 / 04</span>
+    <div class="top"><span class="icon" data-i="scan-eye"></span><span class="pill solid-orange">Main focus</span></div>
+    <div class="display">Computer<br><span class="accent">vision</span></div>
+    <div class="body muted">Teaching machines to see: recognising, tracking and understanding people, motion and scenes in the real world.</div>
+    <div class="row"><span class="pill outline">Detection</span><span class="pill outline">Tracking</span><span class="pill outline">Motion capture</span></div>
+  </section>
+
+  <section class="panel orange cell wide">
+    <div class="gridbg"></div>
+    <svg class="node" viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30H96L120 6H206"/><circle cx="14" cy="30" r="9"/><circle cx="14" cy="30" r="2.5" fill="currentColor" stroke="none"/><circle cx="206" cy="6" r="4.5" fill="currentColor" stroke="none"/></svg>
+    <div class="top"><span class="icon" data-i="brain-circuit"></span><span class="label">R–02</span></div>
+    <div class="h3">Artificial intelligence</div>
+    <div class="small">Machine learning and deep learning, the engine behind everything we build.</div>
+  </section>
+
+  <section class="panel peach cell">
+    <div class="dots"></div>
+    <div class="top" style="color:var(--orange-700)"><span class="icon" data-i="hand"></span><span class="label">R–03</span></div>
+    <div class="h3">Sign-language generation</div>
+    <div class="small">AI that signs, making communication accessible.</div>
+  </section>
+
+  <section class="panel paper cell">
+    <div class="gridbg"></div>
+    <div class="top"><span class="icon" data-i="cpu" style="color:var(--orange-500)"></span><span class="label muted">R–04</span></div>
+    <div class="h3">Internet of Things</div>
+    <div class="small muted">Connected devices and embedded systems, built and deployed.</div>
+  </section>
+</div>
+<script src="icons.js"></script>
+</body></html>

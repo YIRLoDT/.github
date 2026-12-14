@@ -1,0 +1,91 @@
+/* YIRLoDT README graphics — tokens copied from the YIRLoDT Design System (v2) */
+@import url(fonts.css);
+
+:root{
+  --orange-50:#FFF3EA; --orange-100:#FFDDC2; --orange-300:#FFA35C;
+  --orange-500:#FF6B00; --orange-600:#EB5A00; --orange-700:#B84400;
+  --red-wm:#F2541B; --amber-400:#FFA62E;
+  --ink-950:#1A0B06; --ink-900:#24130D; --ink-800:#3A251D; --ink-600:#6B5A53;
+  --ink-400:#A39690; --ink-200:#DDD6D2; --ink-100:#ECE8E5; --paper-50:#F5F3F0; --white:#FFFFFF;
+  --grad-signal:linear-gradient(90deg,#F2541B 0%,#FF6B00 50%,#FFA62E 100%);
+  --font-display:"Hanken Grotesk",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --gap:12px; --r-panel:32px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
+body{font-family:var(--font-display);color:var(--ink-950);-webkit-font-smoothing:antialiased}
+
+/* the graphic root — screenshot target */
+.g{display:grid;gap:var(--gap);position:relative}
+
+.panel{border-radius:var(--r-panel);padding:40px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.ink{background:var(--ink-950);color:var(--paper-50)}
+.orange{background:var(--orange-500);color:var(--ink-950)}
+.peach{background:var(--orange-100);color:var(--ink-950)}
+.white{background:var(--white);box-shadow:inset 0 0 0 1px var(--ink-200)}
+.paper{background:var(--paper-50);box-shadow:inset 0 0 0 1px var(--ink-200)}
+
+/* type */
+.eyebrow{font:500 13px/1 var(--font-mono);letter-spacing:.28em;text-transform:uppercase}
+.label{font:500 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.display{font-weight:800;letter-spacing:-.045em;line-height:.88}
+.h1{font-weight:700;font-size:56px;letter-spacing:-.025em;line-height:1.05}
+.h2{font-weight:700;font-size:40px;letter-spacing:-.025em;line-height:1.05}
+.h3{font-weight:700;font-size:28px;letter-spacing:-.025em;line-height:1.15}
+.lead{font-weight:500;font-size:20px;line-height:1.4}
+.body{font-weight:400;font-size:17px;line-height:1.5}
+.small{font-weight:400;font-size:15px;line-height:1.5}
+.accent{color:var(--orange-500)}
+.muted{color:var(--ink-600)}
+.ink .muted{color:var(--ink-400)}
+
+/* construction grid — the system's "digital" texture */
+.gridbg{position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(to right,rgba(26,11,6,.07) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(26,11,6,.07) 1px,transparent 1px);
+  background-size:48px 48px;background-position:-1px -1px}
+.ink .gridbg{background-image:
+    linear-gradient(to right,rgba(245,243,240,.07) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(245,243,240,.07) 1px,transparent 1px)}
+.orange .gridbg{background-image:
+    linear-gradient(to right,rgba(26,11,6,.10) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(26,11,6,.10) 1px,transparent 1px)}
+.cross{position:absolute;width:18px;height:18px;pointer-events:none}
+.cross::before,.cross::after{content:"";position:absolute;background:currentColor}
+.cross::before{left:8px;top:0;width:2px;height:18px}
+.cross::after{top:8px;left:0;height:2px;width:18px}
+.coord{position:absolute;font:500 11px/1 var(--font-mono);letter-spacing:.08em;opacity:.55}
+
+/* dot matrix for peach fills */
+.dots{position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(184,68,0,.22) 1.4px,transparent 1.6px);background-size:14px 14px}
+
+/* pills / chips */
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:10px 16px;font:500 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.pill.outline{box-shadow:inset 0 0 0 1.5px currentColor}
+.pill.solid-ink{background:var(--ink-950);color:var(--paper-50)}
+.pill.solid-orange{background:var(--orange-500);color:var(--ink-950)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.spacer{flex:1}
+
+/* icon wrapper — filled by render script */
+.icon svg{display:block;width:100%;height:100%}
+
+/* photo frame */
+.photo{border-radius:var(--r-panel);overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.chip{position:absolute;display:inline-flex;gap:10px;align-items:center;background:rgba(26,11,6,.72);backdrop-filter:blur(8px);color:var(--paper-50);
+  border-radius:999px;padding:9px 14px;font:500 12px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.chip b{color:var(--orange-500);font-weight:500}
+.bracket{position:absolute;width:40px;height:40px;border:0 solid var(--orange-500)}
+.bracket.tl{top:20px;left:20px;border-top-width:4px;border-left-width:4px;border-top-left-radius:10px}
+.bracket.tr{top:20px;right:20px;border-top-width:4px;border-right-width:4px;border-top-right-radius:10px}
+.bracket.bl{bottom:20px;left:20px;border-bottom-width:4px;border-left-width:4px;border-bottom-left-radius:10px}
+.bracket.br{bottom:20px;right:20px;border-bottom-width:4px;border-right-width:4px;border-bottom-right-radius:10px}
+
+/* arrow disc (forward CTA) */
+.disc{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--orange-500);color:var(--ink-950)}
+.disc .icon{width:22px;height:22px}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css">
+<style>
+.g{width:1280px;height:380px;grid-template-columns:1fr 380px}
+.main{padding:44px 52px}
+.top{display:flex;justify-content:space-between;position:relative}
+.main .display{font-size:120px;margin-top:auto;position:relative}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:26px;position:relative}
+.cta{display:inline-flex;align-items:center;gap:16px;background:var(--ink-950);color:var(--paper-50);border-radius:999px;padding:8px 8px 8px 26px;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.side{padding:36px 40px}
+.side .h2{margin-top:auto}
+.side .node{width:180px;color:var(--orange-500);position:absolute;right:-24px;top:40px}
+</style></head><body>
+<div class="g" id="g">
+  <section class="panel orange main">
+    <div class="gridbg"></div>
+    <span class="cross" style="top:20px;right:20px;color:var(--ink-950)"></span>
+    <div class="top"><span class="eyebrow">// join_the_lab</span></div>
+    <div class="display">Join the lab.</div>
+    <div class="foot">
+      <div class="lead">Gia nhập YIRLoDT — học, nghiên cứu, tạo tác động.</div>
+      <span class="cta">Nộp hồ sơ ngay <span class="disc"><span class="icon" data-i="arrow-up-right"></span></span></span>
+    </div>
+  </section>
+  <section class="panel ink side">
+    <svg class="node" viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30H96L120 6H206"/><circle cx="14" cy="30" r="9"/><circle cx="14" cy="30" r="2.5" fill="currentColor" stroke="none"/><circle cx="206" cy="6" r="4.5" fill="currentColor" stroke="none"/></svg>
+    <span class="label muted">Open to students</span>
+    <div class="h2">Recruiting<br><span class="accent">every cohort.</span></div>
+    <div class="small muted" style="margin-top:14px">Tuyển thành viên mỗi khoá.</div>
+  </section>
+</div>
+<script src="icons.js"></script>
+</body></html>

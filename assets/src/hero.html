@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css">
+<style>
+.g{width:1280px;height:520px;grid-template-columns:808px 1fr;grid-template-rows:1fr 196px}
+.main{grid-row:1/3;padding:48px 56px}
+.main .top{display:flex;justify-content:space-between;align-items:center;position:relative}
+.wm{width:600px;margin-top:64px;position:relative}
+.name{margin-top:28px;position:relative}
+.vn{margin-top:10px;position:relative}
+.main .foot{display:flex;justify-content:space-between;align-items:flex-end;position:relative}
+.what{padding:36px 40px}
+.what .big{font-size:60px;margin-top:auto}
+.what .node{position:absolute;right:-20px;top:30px;width:200px;color:var(--ink-950);opacity:.9}
+.where{padding:30px 40px;justify-content:space-between}
+.where .h3{font-size:30px}
+</style></head><body>
+<div class="g" id="g">
+  <section class="panel white main">
+    <div class="gridbg"></div>
+    <span class="cross" style="top:20px;left:20px;color:var(--orange-500)"></span>
+    <span class="cross" style="bottom:20px;right:20px;color:var(--orange-500)"></span>
+    <div class="top">
+      <span class="eyebrow">// PTIT · Khoa Trí tuệ nhân tạo</span>
+      <span class="label muted">SYS/01</span>
+    </div>
+    <img class="wm" src="../brand/yirlodt-wordmark.svg" alt="">
+    <div class="name h3">Young Innovation Research Laboratory<br>on Digital Technology</div>
+    <div class="vn body muted">Lab Nghiên cứu Sáng tạo trẻ về Công nghệ số</div>
+    <div class="spacer"></div>
+    <div class="foot">
+      <div class="lead">Ý tưởng hôm nay, <span style="color:var(--orange-700)">kiến tạo ngày mai.</span></div>
+      <div class="row"><span class="pill solid-ink">Computer vision</span><span class="pill outline">AI</span><span class="pill outline">IoT</span></div>
+    </div>
+  </section>
+
+  <section class="panel orange what">
+    <div class="gridbg"></div>
+    <svg class="node" viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30H96L120 6H206"/><circle cx="14" cy="30" r="9"/><circle cx="14" cy="30" r="2.5" fill="currentColor" stroke="none"/><circle cx="206" cy="6" r="4.5" fill="currentColor" stroke="none"/></svg>
+    <span class="eyebrow" style="position:relative">// what_we_do</span>
+    <div class="display big" style="position:relative">Research.<br>People.<br>Impact.</div>
+  </section>
+
+  <section class="panel ink where">
+    <div class="row" style="justify-content:space-between"><span class="label muted">20.98° N · 105.79° E</span><span class="label muted">HÀ NỘI, VN</span></div>
+    <div class="h3">From ideas to a<br><span class="accent">brighter tomorrow</span></div>
+  </section>
+</div>
+<script src="icons.js"></script>
+</body></html>
